@@ -1,0 +1,7 @@
+{
+  "name": "test-on-save",
+  "version": "1.0.0",
+  "description": "Run the Vitest suite whenever a file under src/ changes",
+  "trigger": { "type": "fileSave", "patterns": ["src/**/*.ts", "src/**/*.tsx"] },
+  "action": { "type": "runCommand", "command": "npm test" }
+}

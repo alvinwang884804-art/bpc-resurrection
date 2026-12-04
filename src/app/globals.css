@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* ── Print styles ──────────────────────────────────────────── */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-full {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  body {
+    font-size: 11pt;
+    color: #000;
+    background: #fff;
+  }
+  /* Keep result panels visible and full-width */
+  #results {
+    display: block !important;
+    width: 100% !important;
+  }
+}
